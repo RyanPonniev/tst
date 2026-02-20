@@ -1,0 +1,89 @@
+#timidez{
+    position: relative;
+    left: 160px;
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#timidez>img{
+    
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#timidez-audio{
+    position: relative;
+    bottom: 120px;
+    left: 200px;
+}
+
+#zelda-funk{
+    position: relative;
+    top: 270px;
+    right: 448px;
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#zelda-funk>img{
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#zelda-funk-audio{
+    position: relative;
+    bottom: 160px;
+    left: 500px;
+}
+
+#maturidade{
+    position: relative;
+    top: 230px;
+    right: 145px;
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#maturidade>img{
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#maturidade-audio{
+    position: relative;
+    top: 110px;
+    right: 103px;
+}
+
+#tudo-aconteceu{
+    position: relative;
+    top: 200px;
+    left: 161px;
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#tudo-aconteceu>img{
+    height: 200px;
+    width: 200px;
+    border-radius: 7px;
+
+}
+
+#tudo-aconteceu-audio{
+    position: relative;
+    top: 70px;
+    left: 200px;
+}
+
